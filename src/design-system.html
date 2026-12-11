@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-text="md">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system · IISER Kolkata</title>
+  <meta name="description" content="Colour, type, components, sitemap, and the reasoning behind the IISER Kolkata website prototype.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a2647">
+  <!-- @include meta.html -->
+</head>
+<body class="page">
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- @include header.html -->
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Prototype foundations</p>
+        <h1>The system behind the pages.</h1>
+        <p class="lede">Tokens, type, components, and the navigation map. The developer handoff, including Django partials, CSS architecture, and interaction specs, is in DESIGN.md.</p>
+      </div>
+    </header>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="ds-block">
+          <h2>Colour</h2>
+          <p class="muted" style="margin-bottom:0.8rem">Navy, gold, and orange, matching the Students’ Affairs site. Gold is for marks and eyebrows. Orange is the action colour. Body text stays ink.</p>
+          <div class="swatch-grid">
+            <div class="swatch" style="background:#0a2647;color:#fff">Navy<br>#0A2647</div>
+            <div class="swatch" style="background:#071a33;color:#fff">Navy deep<br>#071A33</div>
+            <div class="swatch" style="background:#d4a537;color:#071a33">Gold<br>#D4A537</div>
+            <div class="swatch" style="background:#b8862a;color:#071a33">Gold deep<br>#B8862A</div>
+            <div class="swatch" style="background:#e8721e;color:#fff">Orange<br>#E8721E</div>
+            <div class="swatch" style="background:#f4f6f9;color:#1c2733">Paper<br>#F4F6F9</div>
+            <div class="swatch" style="background:#ffffff;color:#1c2733;border:1px solid #d8dee6">White<br>#FFFFFF</div>
+            <div class="swatch" style="background:#1c2733;color:#fff">Ink<br>#1C2733</div>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Typography</h2>
+          <div class="type-sample"><p class="token-name">Poppins · display</p><p class="display" style="font-size:clamp(2.4rem,5vw,4rem)">Science, taught inside the laboratory.</p></div>
+          <div class="type-sample"><p class="token-name">Inter · interface</p><p>Body text, navigation, and buttons. Weights 400 and 500 do almost all the work.</p></div>
+          <div class="type-sample"><p class="token-name">IBM Plex Mono · meta</p><p class="eyebrow">01 — Eyebrows, dates, and figure labels</p></div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Buttons</h2>
+          <div class="btn-row" style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center">
+            <a class="btn btn-fill" href="#buttons">Primary</a>
+            <a class="btn btn-line" href="#buttons">Secondary</a>
+            <a class="btn btn-brass" href="#buttons">Gold</a>
+            <span style="background:#0a2647;padding:0.6rem;border-radius:999px"><a class="btn btn-ghost" href="#buttons">On dark</a></span>
+            <a class="btn-text" href="#buttons">Text link →</a>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Cards</h2>
+          <div class="bento">
+            <article class="card">
+              <div class="media"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt=""></div>
+              <div class="card-body">
+                <p class="card-meta">Research card</p>
+                <h3>A centre, a picture, one sentence.</h3>
+                <p class="muted">Same shell for news. The image ratio stays 16:10 so a CMS cannot break the grid.</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <p class="card-meta">News card · without image</p>
+                <h3>Not every announcement needs a photograph.</h3>
+                <p class="muted">Notices stay in a list. Stories earn a card.</p>
+              </div>
+            </article>
+          </div>
+          <div class="leader-grid" style="margin-top:0.8rem">
+            <article class="faculty-card">
+              <div class="avatar" aria-hidden="true">FC</div>
+              <div>
+                <p class="card-meta">Faculty card</p>
+                <h3>Name, role, one line of work</h3>
+                <p>Monogram until a real portrait exists. Never a stock face.</p>
+              </div>
+            </article>
+            <article class="visit-card">
+              <p class="card-meta">Event</p>
+              <h3 class="serif" style="font-size:1.4rem;font-weight:550">28 Feb · National Science Day</h3>
+              <p>Date, label, title, one sentence. Sample dates wear a clay tag.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Grid</h2>
+          <p class="muted">Content width 1180px. Wide media and the header 1320px. Twelve is unnecessary: pages use a 12-column idea only as 6 statistics, 4 programmes, 5 portals. Gaps are 12–16px. Section padding is 5.2rem, less on small screens.</p>
+          <div class="stat-band" style="margin-top:1rem">
+            <div class="stat"><span class="stat-num">6</span><span class="stat-label">Stat cells</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label">Programme steps</span></div>
+            <div class="stat"><span class="stat-num">8</span><span class="stat-label">Primary nav items</span></div>
+            <div class="stat"><span class="stat-num">22</span><span class="stat-label">Card radius, px</span></div>
+            <div class="stat"><span class="stat-num">44</span><span class="stat-label">Minimum tap, px</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Type families</span></div>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Icons</h2>
+          <p class="muted" style="margin-bottom:0.7rem">Inline SVG only. No icon font. Stroke 1.7, 24px viewBox.</p>
+          <div class="icon-row">
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>Search</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5l7 7-7 7"></path></svg>Next</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"></path></svg>Close</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>Place</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>Date</div>
+          </div>
+        </div>
+
+        <div class="ds-block" id="sitemap">
+          <h2>Sitemap</h2>
+          <p class="muted" style="margin-bottom:0.8rem">Eight primary items. Everything else is a mega-menu link, a footer link, or an external system. NIRF, RTI, and the notice board are no longer peers of Research.</p>
+          <div class="sitemap">
+            <article>
+              <h3>About</h3>
+              <a href="about.html">Institute</a>
+              <a href="about.html#mission">Mission and vision</a>
+              <a href="about.html#director">Director</a>
+              <a href="about.html#timeline">Timeline</a>
+              <a href="about.html#leadership">Leadership</a>
+              <a href="about.html#campus">Campus</a>
+              <a href="about.html#gallery">Gallery</a>
+              <a href="about.html#visit">Visit</a>
+            </article>
+            <article>
+              <h3>Academic</h3>
+              <a href="academics.html#bsms">BS–MS</a>
+              <a href="academics.html#ms">MS</a>
+              <a href="academics.html#iphd">Integrated PhD</a>
+              <a href="academics.html#phd">PhD</a>
+              <a href="academics.html#departments">Departments</a>
+              <a href="https://academic.iiserkol.ac.in/">Academic office</a>
+            </article>
+            <article>
+              <h3>Research</h3>
+              <a href="research.html#departments">Departments</a>
+              <a href="research.html#centres">Centres</a>
+              <a href="research.html#facilities">Facilities</a>
+              <a href="research.html#output">Projects and patents</a>
+              <a href="research.html#faculty">Faculty explorer</a>
+            </article>
+            <article>
+              <h3>Students and services</h3>
+              <a href="index.html#campus">Campus life</a>
+              <a href="index.html#notices">Notice board</a>
+              <a href="index.html#portals">Admissions, Samarth, alumni</a>
+              <a href="https://calendar.iiserkol.ac.in/">Calendar</a>
+              <a href="https://helpdesk.iiserkol.ac.in/">Help desk</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Why the pages are arranged this way</h2>
+          <div class="rationale">
+            <article>
+              <h3>Find</h3>
+              <p>The current header is a list of modules. The new one is a list of tasks: understand the institute, study, do research, live here, apply, read the news, get in touch. Notices and NIRF remain reachable. They no longer compete with the science.</p>
+            </article>
+            <article>
+              <h3>Trust</h3>
+              <p>Numbers on the site are the ones the institute has already published. Sample events are labelled. Faculty portraits are monograms. Representative photography is described as such, so the prototype cannot be mistaken for a campus shoot.</p>
+            </article>
+            <article>
+              <h3>Maintain</h3>
+              <p>Colour and type live in tokens. Header and footer are partials. Cards repeat one pattern. A Django project can include those partials and replace the static figures with querysets without restyling the page.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Django shape</h2>
+          <pre class="code">templates/base.html
+  {% include "partials/header.html" %}
+  {% block content %}{% endblock %}
+  {% include "partials/footer.html" %}
+
+partials/header.html          navigation, search
+partials/footer.html          footer, lightbox
+static/css/tokens.css         the only place colours change
+static/css/components.css     buttons, cards, nav, hero
+static/js/main.js             behaviour, no framework</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- @include footer.html -->
+</body>
+</html>

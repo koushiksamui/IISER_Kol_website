@@ -1,0 +1,41 @@
+/* Design tokens — IISER Kolkata redesign
+   Django: ship this file unchanged from static/css/tokens.css
+   Change the institute look here, not inside components. */
+
+:root {
+  /* Aligned with the Students' Affairs site: navy, gold, orange. */
+  --navy-950: #071a33;
+  --navy-900: #0a2647;
+  --navy-800: #123a6b;
+  --navy-100: #e7eef7;
+  --gold-500: #d4a537;
+  --gold-600: #b8862a;
+  --gold-100: #fbf1d9;
+  --orange-500: #e8721e;
+  --ink: #1c2733;
+  --ink-soft: #123a6b;
+  --muted: #5b6672;
+  --paper: #f4f6f9;
+  --paper-2: #e7eef7;
+  --white: #ffffff;
+  --line: rgba(10, 38, 71, 0.12);
+  --line-strong: rgba(10, 38, 71, 0.22);
+  --brass: #b8862a;
+  --brass-2: #d4a537;
+  --canopy: #b8862a;
+  --canopy-2: #d4a537;
+  --clay: #e8721e;
+  --header-h: 78px;
+  --serif: "Poppins", "Segoe UI", sans-serif;
+  --sans: "Inter", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --shadow: 0 20px 48px rgba(7, 26, 51, 0.12);
+  --radius: 20px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --max: 1180px;
+  --wide: 1320px;
+}
+
+html[data-text="sm"] { font-size: 15px; }
+html[data-text="md"] { font-size: 16.5px; }
+html[data-text="lg"] { font-size: 18.5px; }

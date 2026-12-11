@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" data-text="md">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system · IISER Kolkata</title>
+  <meta name="description" content="Colour, type, components, sitemap, and the reasoning behind the IISER Kolkata website prototype.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a2647">
+  <link rel="icon" href="static/iiser_logo.png" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/tokens.css">
+<link rel="stylesheet" href="static/css/base.css">
+<link rel="stylesheet" href="static/css/components.css">
+<link rel="stylesheet" href="static/css/pages.css">
+
+</head>
+<body class="page">
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- django-partial: partials/header.html -->
+<header class="site-header" data-header>
+  <div class="nav-bar wrap-wide">
+    <a class="brand" href="index.html" aria-label="IISER Kolkata, home">
+      <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+        <circle cx="18" cy="18" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+        <ellipse cx="18" cy="18" rx="14" ry="5.2" fill="none" stroke="currentColor" stroke-width="1.2" transform="rotate(-28 18 18)"></ellipse>
+        <circle cx="29" cy="11" r="1.8" fill="#d4a537"></circle>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">IISER Kolkata</span>
+        <span class="brand-sub">Mohanpur</span>
+      </span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-list" id="primary-nav">
+        <li class="has-mega" data-nav="about.html">
+          <button class="nav-link" type="button" aria-expanded="false">About <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="about.html"><strong>The institute</strong><span>A research university since 2006</span></a>
+                <a href="about.html#mission"><strong>Mission and vision</strong><span>Teaching inside active research</span></a>
+                <a href="about.html#director"><strong>Director’s message</strong><span>Prof. Sunil Kumar Khare</span></a>
+                <a href="about.html#timeline"><strong>Timeline</strong><span>From foundation to national importance</span></a>
+                <a href="about.html#leadership"><strong>Leadership</strong><span>Director, Board, and offices</span></a>
+                <a href="about.html#campus"><strong>Campus</strong><span>Mohanpur, Nadia, West Bengal</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Since 2012</p>
+                <p>An Institute of National Importance.</p>
+                <a href="about.html#gallery">Walk the gallery</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega" data-nav="academics.html">
+          <button class="nav-link" type="button" aria-expanded="false">Academic <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="academics.html"><strong>Programmes</strong><span>BS–MS through postdoctoral work</span></a>
+                <a href="academics.html#bsms"><strong>BS–MS</strong><span>Five-year dual degree</span></a>
+                <a href="academics.html#ms"><strong>MS</strong><span>Including MS by Research</span></a>
+                <a href="academics.html#iphd"><strong>Integrated PhD</strong><span>Research from the master’s years</span></a>
+                <a href="academics.html#phd"><strong>PhD</strong><span>Doctoral training across seven departments</span></a>
+                <a href="research.html#departments"><strong>Departments</strong><span>Where the majors and labs live</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Academic office</p>
+                <p>Calendars, courses, and student records.</p>
+                <a href="https://academic.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Open the academic portal<span class="sr-only"> (opens in a new tab)</span></a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega" data-nav="research.html">
+          <button class="nav-link" type="button" aria-expanded="false">Research <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="research.html"><strong>Overview</strong><span>Science across the campus</span></a>
+                <a href="research.html#departments"><strong>Departments</strong><span>Seven academic homes</span></a>
+                <a href="research.html#centres"><strong>Centres</strong><span>CESSI, CAFM, NCHPS, CCES</span></a>
+                <a href="research.html#facilities"><strong>Facilities</strong><span>Instruments, computing, laboratories</span></a>
+                <a href="research.html#output"><strong>Projects and patents</strong><span>Sponsored research in public figures</span></a>
+                <a href="research.html#faculty"><strong>Faculty explorer</strong><span>Centre leadership, ready for a full directory</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Four centres</p>
+                <p>Space, materials, pressure, and climate.</p>
+                <a href="research.html#cessi">Start with CESSI</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="nav-link" type="button" aria-expanded="false">Students <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="index.html#campus"><strong>Campus life</strong><span>A residential scientific community</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/students-affairs-council-(sac)" target="_blank" rel="noopener noreferrer"><strong>Students’ Affairs Council</strong><span>Elected student self-governance</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/placement" target="_blank" rel="noopener noreferrer"><strong>Placement</strong><span>Careers beyond the thesis</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/alumni" target="_blank" rel="noopener noreferrer"><strong>Alumni</strong><span>The IISER Kolkata network</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/fee-structure" target="_blank" rel="noopener noreferrer"><strong>Fees</strong><span>Current fee structure</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/anti-ragging" target="_blank" rel="noopener noreferrer"><strong>Anti-ragging</strong><span>Campus safety and conduct</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Student life</p>
+                <p>Inquivesta, E-Cell, and halls of residence.</p>
+                <a href="https://www.iiserkol.ac.in/web/students/inquivesta" target="_blank" rel="noopener noreferrer">Inquivesta<span class="sr-only"> (opens in a new tab)</span></a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="nav-link" type="button" aria-expanded="false">Facilities <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="https://www.iiserkol.ac.in/web/facilities/hostel" target="_blank" rel="noopener noreferrer"><strong>Hostels</strong><span>Residential halls</span></a>
+                <a href="https://www.iiserkol.ac.in/web/facilities/library" target="_blank" rel="noopener noreferrer"><strong>Library</strong><span>Collections and reading rooms</span></a>
+                <a href="https://www.iiserkol.ac.in/web/facilities/medical" target="_blank" rel="noopener noreferrer"><strong>Medical</strong><span>Campus health services</span></a>
+                <a href="https://www.iiserkol.ac.in/web/facilities/mind-care-and-wellness-centre" target="_blank" rel="noopener noreferrer"><strong>Mind care</strong><span>Wellness centre</span></a>
+                <a href="https://www.iiserkol.ac.in/web/facilities/computing" target="_blank" rel="noopener noreferrer"><strong>Computing</strong><span>Networks and labs</span></a>
+                <a href="https://www.iiserkol.ac.in/web/facilities/rn-tagore-auditorium" target="_blank" rel="noopener noreferrer"><strong>RN Tagore Auditorium</strong><span>Lectures and gatherings</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Research labs</p>
+                <p>Shared instruments sit with the science, not in a side menu.</p>
+                <a href="research.html#facilities">See research facilities</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="nav-link" type="button" aria-expanded="false">Admissions <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="https://apply.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer"><strong>Apply now</strong><span>Student application portal</span></a>
+                <a href="academics.html"><strong>Choose a programme</strong><span>BS–MS, MS, Integrated PhD, PhD</span></a>
+                <a href="https://apply.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer"><strong>Recruitment</strong><span>Faculty and staff openings</span></a>
+                <a href="academics.html#bsms"><strong>BS–MS pathway</strong><span>How the five years unfold</span></a>
+                <a href="https://www.iiserkol.ac.in/web/students/fee-structure" target="_blank" rel="noopener noreferrer"><strong>Fees</strong><span>Published fee structure</span></a>
+                <a href="about.html#visit"><strong>Visit before you apply</strong><span>Campus days and school visits</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">2025–26</p>
+                <p>New routes in data, sustainability, and research.</p>
+                <a href="academics.html#ms">See the new programmes</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="nav-link" type="button" aria-expanded="false">News <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="index.html#news"><strong>Stories</strong><span>Milestones and announcements</span></a>
+                <a href="index.html#events"><strong>Events</strong><span>Timeline, with sample entries marked</span></a>
+                <a href="index.html#notices"><strong>Notice board</strong><span>The short list people actually need</span></a>
+                <a href="https://calendar.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer"><strong>Calendar</strong><span>Live institute calendar</span></a>
+                <a href="https://www.iiserkol.ac.in/web/about-us/news-&-press-release" target="_blank" rel="noopener noreferrer"><strong>Press</strong><span>News and releases</span></a>
+                <a href="https://www.iiserkol.ac.in/web/about-us/newsletter" target="_blank" rel="noopener noreferrer"><strong>Newsletter</strong><span>Institute newsletter</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">This week</p>
+                <p>Notices stay quiet. The science stays forward.</p>
+                <a href="index.html#news">Read the latest stories</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="nav-link" type="button" aria-expanded="false">Contact <i class="chev" aria-hidden="true"></i></button>
+          <div class="mega">
+            <div class="mega-inner">
+              <div class="mega-links">
+                <a href="about.html#visit"><strong>Visit the campus</strong><span>Mohanpur, Nadia, West Bengal</span></a>
+                <a href="https://helpdesk.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer"><strong>Help desk</strong><span>Questions and requests</span></a>
+                <a href="https://www.iiserkol.ac.in/web/about-us/administration" target="_blank" rel="noopener noreferrer"><strong>Administration</strong><span>Offices and governance</span></a>
+                <a href="https://www.iiserkol.ac.in/web/about-us/rti-information" target="_blank" rel="noopener noreferrer"><strong>RTI</strong><span>Public information</span></a>
+                <a href="https://intranet.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer"><strong>Intranet</strong><span>For the campus community</span></a>
+                <a href="design-system.html"><strong>Design system</strong><span>Prototype foundations</span></a>
+              </div>
+              <aside class="mega-aside">
+                <p class="eyebrow">Postal address</p>
+                <p>Mohanpur, Nadia, West Bengal 741246.</p>
+                <a href="about.html#visit">Plan a visit</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="text-size" role="group" aria-label="Text size">
+        <button type="button" data-text-size="sm" aria-pressed="false">A−<span class="sr-only"> smaller text</span></button>
+        <button type="button" data-text-size="md" aria-pressed="true">A<span class="sr-only"> default text</span></button>
+        <button type="button" data-text-size="lg" aria-pressed="false">A+<span class="sr-only"> larger text</span></button>
+      </div>
+      <button class="icon-btn" type="button" data-search-open aria-label="Search the site">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+      </button>
+      <a class="btn btn-fill nav-apply" href="https://apply.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Apply</a>
+      <button class="icon-btn nav-toggle" type="button" data-menu aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Open menu</span>
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+
+<div class="search-overlay" data-search hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-row">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+      <label class="sr-only" for="site-search">Search</label>
+      <input id="site-search" data-search-input type="search" placeholder="Search programmes, centres, campus" autocomplete="off">
+      <button class="icon-btn" type="button" data-search-close aria-label="Close search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <p class="search-hint">Press / to search. Arrow keys move through results.</p>
+    <div class="search-results" data-search-results></div>
+  </div>
+</div>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Prototype foundations</p>
+        <h1>The system behind the pages.</h1>
+        <p class="lede">Tokens, type, components, and the navigation map. The developer handoff, including Django partials, CSS architecture, and interaction specs, is in DESIGN.md.</p>
+      </div>
+    </header>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="ds-block">
+          <h2>Colour</h2>
+          <p class="muted" style="margin-bottom:0.8rem">Navy, gold, and orange, matching the Students’ Affairs site. Gold is for marks and eyebrows. Orange is the action colour. Body text stays ink.</p>
+          <div class="swatch-grid">
+            <div class="swatch" style="background:#0a2647;color:#fff">Navy<br>#0A2647</div>
+            <div class="swatch" style="background:#071a33;color:#fff">Navy deep<br>#071A33</div>
+            <div class="swatch" style="background:#d4a537;color:#071a33">Gold<br>#D4A537</div>
+            <div class="swatch" style="background:#b8862a;color:#071a33">Gold deep<br>#B8862A</div>
+            <div class="swatch" style="background:#e8721e;color:#fff">Orange<br>#E8721E</div>
+            <div class="swatch" style="background:#f4f6f9;color:#1c2733">Paper<br>#F4F6F9</div>
+            <div class="swatch" style="background:#ffffff;color:#1c2733;border:1px solid #d8dee6">White<br>#FFFFFF</div>
+            <div class="swatch" style="background:#1c2733;color:#fff">Ink<br>#1C2733</div>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Typography</h2>
+          <div class="type-sample"><p class="token-name">Poppins · display</p><p class="display" style="font-size:clamp(2.4rem,5vw,4rem)">Science, taught inside the laboratory.</p></div>
+          <div class="type-sample"><p class="token-name">Inter · interface</p><p>Body text, navigation, and buttons. Weights 400 and 500 do almost all the work.</p></div>
+          <div class="type-sample"><p class="token-name">IBM Plex Mono · meta</p><p class="eyebrow">01 — Eyebrows, dates, and figure labels</p></div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Buttons</h2>
+          <div class="btn-row" style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center">
+            <a class="btn btn-fill" href="#buttons">Primary</a>
+            <a class="btn btn-line" href="#buttons">Secondary</a>
+            <a class="btn btn-brass" href="#buttons">Gold</a>
+            <span style="background:#0a2647;padding:0.6rem;border-radius:999px"><a class="btn btn-ghost" href="#buttons">On dark</a></span>
+            <a class="btn-text" href="#buttons">Text link →</a>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Cards</h2>
+          <div class="bento">
+            <article class="card">
+              <div class="media"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt=""></div>
+              <div class="card-body">
+                <p class="card-meta">Research card</p>
+                <h3>A centre, a picture, one sentence.</h3>
+                <p class="muted">Same shell for news. The image ratio stays 16:10 so a CMS cannot break the grid.</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <p class="card-meta">News card · without image</p>
+                <h3>Not every announcement needs a photograph.</h3>
+                <p class="muted">Notices stay in a list. Stories earn a card.</p>
+              </div>
+            </article>
+          </div>
+          <div class="leader-grid" style="margin-top:0.8rem">
+            <article class="faculty-card">
+              <div class="avatar" aria-hidden="true">FC</div>
+              <div>
+                <p class="card-meta">Faculty card</p>
+                <h3>Name, role, one line of work</h3>
+                <p>Monogram until a real portrait exists. Never a stock face.</p>
+              </div>
+            </article>
+            <article class="visit-card">
+              <p class="card-meta">Event</p>
+              <h3 class="serif" style="font-size:1.4rem;font-weight:550">28 Feb · National Science Day</h3>
+              <p>Date, label, title, one sentence. Sample dates wear a clay tag.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Grid</h2>
+          <p class="muted">Content width 1180px. Wide media and the header 1320px. Twelve is unnecessary: pages use a 12-column idea only as 6 statistics, 4 programmes, 5 portals. Gaps are 12–16px. Section padding is 5.2rem, less on small screens.</p>
+          <div class="stat-band" style="margin-top:1rem">
+            <div class="stat"><span class="stat-num">6</span><span class="stat-label">Stat cells</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label">Programme steps</span></div>
+            <div class="stat"><span class="stat-num">8</span><span class="stat-label">Primary nav items</span></div>
+            <div class="stat"><span class="stat-num">22</span><span class="stat-label">Card radius, px</span></div>
+            <div class="stat"><span class="stat-num">44</span><span class="stat-label">Minimum tap, px</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Type families</span></div>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Icons</h2>
+          <p class="muted" style="margin-bottom:0.7rem">Inline SVG only. No icon font. Stroke 1.7, 24px viewBox.</p>
+          <div class="icon-row">
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>Search</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5l7 7-7 7"></path></svg>Next</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"></path></svg>Close</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>Place</div>
+            <div class="icon-sample"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>Date</div>
+          </div>
+        </div>
+
+        <div class="ds-block" id="sitemap">
+          <h2>Sitemap</h2>
+          <p class="muted" style="margin-bottom:0.8rem">Eight primary items. Everything else is a mega-menu link, a footer link, or an external system. NIRF, RTI, and the notice board are no longer peers of Research.</p>
+          <div class="sitemap">
+            <article>
+              <h3>About</h3>
+              <a href="about.html">Institute</a>
+              <a href="about.html#mission">Mission and vision</a>
+              <a href="about.html#director">Director</a>
+              <a href="about.html#timeline">Timeline</a>
+              <a href="about.html#leadership">Leadership</a>
+              <a href="about.html#campus">Campus</a>
+              <a href="about.html#gallery">Gallery</a>
+              <a href="about.html#visit">Visit</a>
+            </article>
+            <article>
+              <h3>Academic</h3>
+              <a href="academics.html#bsms">BS–MS</a>
+              <a href="academics.html#ms">MS</a>
+              <a href="academics.html#iphd">Integrated PhD</a>
+              <a href="academics.html#phd">PhD</a>
+              <a href="academics.html#departments">Departments</a>
+              <a href="https://academic.iiserkol.ac.in/">Academic office</a>
+            </article>
+            <article>
+              <h3>Research</h3>
+              <a href="research.html#departments">Departments</a>
+              <a href="research.html#centres">Centres</a>
+              <a href="research.html#facilities">Facilities</a>
+              <a href="research.html#output">Projects and patents</a>
+              <a href="research.html#faculty">Faculty explorer</a>
+            </article>
+            <article>
+              <h3>Students and services</h3>
+              <a href="index.html#campus">Campus life</a>
+              <a href="index.html#notices">Notice board</a>
+              <a href="index.html#portals">Admissions, Samarth, alumni</a>
+              <a href="https://calendar.iiserkol.ac.in/">Calendar</a>
+              <a href="https://helpdesk.iiserkol.ac.in/">Help desk</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Why the pages are arranged this way</h2>
+          <div class="rationale">
+            <article>
+              <h3>Find</h3>
+              <p>The current header is a list of modules. The new one is a list of tasks: understand the institute, study, do research, live here, apply, read the news, get in touch. Notices and NIRF remain reachable. They no longer compete with the science.</p>
+            </article>
+            <article>
+              <h3>Trust</h3>
+              <p>Numbers on the site are the ones the institute has already published. Sample events are labelled. Faculty portraits are monograms. Representative photography is described as such, so the prototype cannot be mistaken for a campus shoot.</p>
+            </article>
+            <article>
+              <h3>Maintain</h3>
+              <p>Colour and type live in tokens. Header and footer are partials. Cards repeat one pattern. A Django project can include those partials and replace the static figures with querysets without restyling the page.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h2>Django shape</h2>
+          <pre class="code">templates/base.html
+  {% include "partials/header.html" %}
+  {% block content %}{% endblock %}
+  {% include "partials/footer.html" %}
+
+partials/header.html          navigation, search
+partials/footer.html          footer, lightbox
+static/css/tokens.css         the only place colours change
+static/css/components.css     buttons, cards, nav, hero
+static/js/main.js             behaviour, no framework</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- django-partial: partials/footer.html -->
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="hindi">भारतीय विज्ञान शिक्षा एवं अनुसंधान संस्थान कोलकाता</p>
+        <strong>Indian Institute of Science Education and Research Kolkata</strong>
+        <p>Mohanpur, Nadia<br>West Bengal 741246, India</p>
+        <p><a href="https://www.iiserkol.ac.in/web/" target="_blank" rel="noopener noreferrer">Official website</a></p>
+      </div>
+      <div>
+        <h2>Study</h2>
+        <a href="academics.html#bsms">BS–MS</a>
+        <a href="academics.html#ms">MS and MS by Research</a>
+        <a href="academics.html#iphd">Integrated PhD</a>
+        <a href="academics.html#phd">PhD</a>
+        <a href="https://academic.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Academic office</a>
+        <a href="https://www.iiserkol.ac.in/teaching-plan/" target="_blank" rel="noopener noreferrer">Teaching plan</a>
+      </div>
+      <div>
+        <h2>Research</h2>
+        <a href="research.html#departments">Departments</a>
+        <a href="research.html#centres">Centres</a>
+        <a href="research.html#facilities">Facilities and CIF</a>
+        <a href="https://www.iiserkol.ac.in/web/research/central-instrument-facility" target="_blank" rel="noopener noreferrer">Central Instrument Facility</a>
+        <a href="https://cessi.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">CESSI</a>
+        <a href="research.html#faculty">Faculty explorer</a>
+      </div>
+      <div>
+        <h2>Institute</h2>
+        <a href="about.html">About</a>
+        <a href="https://www.iiserkol.ac.in/web/nirf/nirf-2026" target="_blank" rel="noopener noreferrer">NIRF</a>
+        <a href="https://www.iiserkol.ac.in/web/about-us/rti-information" target="_blank" rel="noopener noreferrer">RTI</a>
+        <a href="https://www.iiserkol.ac.in/web/about-us/annual-and-audit-reports" target="_blank" rel="noopener noreferrer">Annual reports</a>
+        <a href="https://www.iiserkol.ac.in/web/students/anti-ragging" target="_blank" rel="noopener noreferrer">Anti-ragging</a>
+        <a href="https://helpdesk.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Help desk</a>
+        <a href="design-system.html">Design system</a>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>Design prototype for an IISER Kolkata website redesign. Not the official website. Figures are from the Director’s Report at the 12th Convocation (24 June 2025) and the NIRF 2026 data submission. Photography is representative.</p>
+      <p><a href="https://www.iiserkol.ac.in/web/" target="_blank" rel="noopener noreferrer">iiserkol.ac.in</a></p>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" data-lightbox hidden>
+  <button class="icon-btn lightbox-close" type="button" data-lightbox-close aria-label="Close image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+  </button>
+  <figure>
+    <img alt="" src="">
+    <figcaption></figcaption>
+  </figure>
+</div>
+<script src="static/js/main.js" defer></script>
+
+</body>
+</html>
