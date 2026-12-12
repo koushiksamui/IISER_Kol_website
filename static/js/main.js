@@ -52,7 +52,7 @@
     if (!header) return;
     const solid = window.scrollY > 24 || document.body.classList.contains("menu-lock");
     header.classList.toggle("is-solid", solid || !document.body.classList.contains("home"));
-    const bar = header.querySelector(".scroll-progress");
+    const bar = document.querySelector(".scroll-progress");
     if (!bar) return;
     const max = document.documentElement.scrollHeight - window.innerHeight;
     bar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0) + ")";
@@ -375,6 +375,22 @@
   setText(["sm", "md", "lg"].includes(stored) ? stored : "md");
   document.querySelectorAll("[data-text-size]").forEach((button) => {
     button.addEventListener("click", () => setText(button.dataset.textSize));
+  });
+
+  let contrast = "normal";
+  try { contrast = localStorage.getItem("iiser-contrast") || "normal"; } catch (err) { contrast = "normal"; }
+  function setContrast(mode) {
+    textRoot.dataset.contrast = mode;
+    try { localStorage.setItem("iiser-contrast", mode); } catch (err) { /* private mode */ }
+    document.querySelectorAll("[data-contrast]").forEach((button) => {
+      button.setAttribute("aria-pressed", mode === "high" ? "true" : "false");
+    });
+  }
+  setContrast(contrast === "high" ? "high" : "normal");
+  document.querySelectorAll("[data-contrast]").forEach((button) => {
+    button.addEventListener("click", () => {
+      setContrast(textRoot.dataset.contrast === "high" ? "normal" : "high");
+    });
   });
 
   const subnav = document.querySelector("[data-subnav]");

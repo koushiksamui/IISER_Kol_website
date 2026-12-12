@@ -25,7 +25,7 @@
   --canopy: #b8862a;
   --canopy-2: #d4a537;
   --clay: #e8721e;
-  --header-h: 78px;
+  --header-h: 48px;
   --serif: "Poppins", "Segoe UI", sans-serif;
   --sans: "Inter", "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
@@ -36,6 +36,16 @@
   --wide: 1320px;
 }
 
-html[data-text="sm"] { font-size: 15px; }
-html[data-text="md"] { font-size: 16.5px; }
-html[data-text="lg"] { font-size: 18.5px; }
+html[data-text="sm"] { font-size: 12.5px; }
+html[data-text="md"] { font-size: 14px; }
+html[data-text="lg"] { font-size: 16px; }
+
+html[data-contrast="high"] {
+  --paper: #ffffff;
+  --paper-2: #f0f2f5;
+  --ink: #000000;
+  --ink-soft: #111111;
+  --muted: #222222;
+  --line: rgba(0, 0, 0, 0.35);
+  --line-strong: rgba(0, 0, 0, 0.7);
+}
